@@ -1,0 +1,5 @@
+{
+  "name": "Network Hero Quiz",
+  "description": "An offline-capable Cisco-style networking quiz app featuring study mode, full practice tests, and a 40-question randomized exam mode.",
+  "requestFramePermissions": []
+}
